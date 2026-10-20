@@ -233,6 +233,50 @@
         "name": "Stockholm",
         "full_address": "Stockholm, Sweden"
       }
+    },
+    {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-86.1540, 39.9700]
+    },
+    "properties": {
+      "name": "Carmel",
+      "full_address": "Carmel, IN 46032"
     }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-86.1599149, 39.7688547]
+    },
+    "properties": {
+      "name": "Downtown Indianapolis",
+      "full_address": "Downtown Indianapolis, Indianapolis, Indiana, USA"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-89.3842, 43.0747]
+    },
+    "properties": {
+      "name": "Madison",
+      "full_address": "Madison, Wisconsin, USA"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-89.7709579, 43.6274794]
+    },
+    "properties": {
+      "name": "Wisconsin Dells",
+      "full_address": "Wisconsin Dells, Wisconsin, USA"
+    }
+  }
   ]
 }
