@@ -41,6 +41,16 @@ seasonsChange();
 
 const workHistory = [
   {
+    company: "BRG (Berkeley Research Group)",
+    role_and_dates: "Junior Software Engineer, Chicago, IL December 2026 - Present",
+    job_functions: [
+      "Develop, test, and maintain automation and AI-enabled solutions, APIs, and integrations that streamline workflows across Finance, Human Resources, Accounting, Payroll, and Legal",
+      "Partner with business stakeholders to gather requirements, document pain points, and identify opportunities for automation and process optimization",
+      "Build and support integrations between enterprise systems, and troubleshoot application, integration, and performance issues",
+      "Write secure, well-documented code that follows coding standards and data governance requirements, and participate in code reviews, change management, and release processes",
+    ],
+  },
+  {
     company: "Allegion",
     role_and_dates: "Software Engineer, Carmel, IN May 2026 - August 2026",
     job_functions: [
@@ -60,7 +70,7 @@ const workHistory = [
       "Selected for the highly competitive Meta x MLH Fellowship, with an acceptance rate of just 2.5%, to contribute to impactful real-world infrastructure projects",
       "Engineered and deployed a scalable, containerized application using Docker and Nginx on DigitalOcean",
       "Automated CI/CD pipelines with GitHub Actions to improve deployment speed and reliability",
-      "Administered Linux servers, writing Bash scripts, and monitoring system performance to ensure uptime",
+      "Administered Linux servers, wrote Bash scripts, and monitored system performance to ensure uptime",
       "Implemented unit tests to validate key application functionality",
       "Partnered with Meta engineers to implement production-grade infrastructure and best practices",
     ],
@@ -72,27 +82,25 @@ const workHistory = [
       "Assisted 7 students in a 20-week part-time coding bootcamp with assignments and technical challenges, providing one-on-one and small group support",
       "Addressed student questions, escalating unresolved issues to the instructor or relevant staff",
       "Fostered collaboration by connecting students with similar challenges and guiding peer-to-peer problem solving",
-      "Collaborated with the instructor to develop and review content, ensuring all materials are approved prior to distribution",
+      "Collaborated with the instructor to develop and review content, ensuring all materials were approved prior to distribution",
       "Gained hands-on experience with foundational Python, React, FastAPI, and Supabase/PostgreSQL",
     ],
   },
   {
     company: "Everyone Can Code Chicago",
-    role_and_dates:
-      "iOS App Developer Intern, Chicago, IL — June 2024 to August 2024",
+    role_and_dates: "iOS App Developer Intern, Chicago, IL June 2024 - August 2024",
     job_functions: [
-      "Gained foundational knowledge of the Swift programming language, enhancing coding proficiency for future impactful iOS development projects",
-      "Collaborated with a team of 3 developers to design, build, and implement functional app features",
-      "Utilized Figma to create a wireframe and designed a Storyboard for early app ideas",
+      "Collaborated with a team of 3 developers to design and implement iOS app features",
+      "Created wireframes and storyboards in Figma to explore early product concepts",
+      "Built interactive user interfaces using SwiftUI and MapKit",
       "Delivered a Minimum Viable Product (MVP) pitch to Apple executives",
-      "Employed Git version control to manage source code changes in a team-based environment",
-      "Built interactive user interfaces and custom views with SwiftUI and MapKit",
+      "Used Git for version control in a team-based development environment",
     ],
   },
   {
     company: "Discovery Partners Institute",
     role_and_dates:
-      "Software Developer Apprentice, Chicago, IL — February 2024 to May 2024",
+      "Software Developer Apprentice, Chicago, IL February 2024 - May 2024",
     job_functions: [
       "Developed scalable full-stack applications using Ruby on Rails and PostgreSQL, applying object-oriented programming principles and a problem-first approach",
       "Executed weekly sprint deliverables in an agile environment, participating in daily stand-ups and retrospectives",
